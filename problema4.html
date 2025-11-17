@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Problema 4 | Estado del Clima</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="container">
+            <h1 class="titulo-navbar">Taller No. 1 - JavaScript</h1>
+            <ul class="nav-links">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="problema1.html">Problema 1</a></li>
+                <li><a href="problema2.html">Problema 2</a></li>
+                <li><a href="problema3.html">Problema 3</a></li>
+                <li><a href="problema4.html">Problema 4</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="seccion-destacada">
+            <h2>Problema 4: Predictor de Estado del Clima</h2>
+            <p>Ingresa la temperatura y humedad relativa para determinar el estado del clima.</p>
+        </section>
+
+        <section class="card">
+            <h3>Ingresa los datos meteorológicos</h3>
+            
+            <div class="form-grid">
+                <div>
+                    <label for="temperatura">Temperatura (°C):</label>
+                    <input type="number" id="temperatura" placeholder="Ej: 22" step="0.1">
+                </div>
+
+                <div>
+                    <label for="humedad">Humedad Relativa (%):</label>
+                    <input type="number" id="humedad" placeholder="Ej: 65" min="0" max="100" step="0.1">
+                </div>
+            </div>
+
+            <div class="button-group">
+                <button class="btn" onclick="calcularClima()">Calcular Estado del Clima</button>
+                <button class="btn btn-secondary" onclick="limpiarProblema4()">Limpiar</button>
+            </div>
+
+            <div id="resultado" class="result">
+                <h4>Estado del Clima:</h4>
+                <p id="textoResultado"></p>
+            </div>
+
+            <div id="error" class="error">
+                <p id="textoError"></p>
+            </div>
+
+            <div class="info-box">
+                <h4>Condiciones:</h4>
+                <ul class="rules-list">
+                    <li>❄️ Temperatura < 10°C: Clima frío</li>
+                    <li>🌤️ 10°C ≤ Temp ≤ 25°C y Humedad < 60%: Templado y seco</li>
+                    <li>☁️ 10°C ≤ Temp ≤ 25°C y Humedad ≥ 60%: Templado y húmedo</li>
+                    <li>🌞 26°C ≤ Temp ≤ 35°C: Clima cálido</li>
+                    <li>🔥 Temperatura > 35°C: Caluroso extremo</li>
+                </ul>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; Interfaces Interactivas con JavaScript - 18 de noviembre de 2025 - Todos los derechos reservados | Taller 1 desarrollado por Shirley Wen | Universidad Tecnológica de Panamá</p>
+    </footer>
+
+    <script src="js/problema4.js"></script>
+</body>
+</html>

@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Problema 1 - Costo de Entrada</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="container">
+            <h1 class="titulo-navbar">Taller No. 1 - JavaScript</h1>
+            <ul class="nav-links">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="problema1.html">Problema 1</a></li>
+                <li><a href="problema2.html">Problema 2</a></li>
+                <li><a href="problema3.html">Problema 3</a></li>
+                <li><a href="problema4.html">Problema 4</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="seccion-destacada">
+            <h2>Problema 1: Costo de Entrada a Parque de Diversión</h2>
+        </section>
+
+        <section class="card">
+            <h3>Ingresa tu edad</h3>
+            
+            <div class="form-item">
+                <label for="edad">Edad:</label>
+                <input type="number" id="edad" placeholder="Ej: 25" min="0">
+            </div>
+
+            <div class="button-group">
+                <button class="btn" onclick="calcularCosto()">Calcular Costo</button>
+                <button class="btn btn-secondary" onclick="limpiarProblema1()">Limpiar</button>
+            </div>
+
+            <div id="resultado" class="result">
+                <h4>Resultado:</h4>
+                <p id="textoResultado"></p>
+            </div>
+
+            <div id="error" class="error">
+                <p id="textoError"></p>
+            </div>
+
+            <div class="info-box">
+                <h4>Reglas de Precios:</h4>
+                <ul class="rules-list">
+                    <li>1 a 4 años: Entrada gratis</li>
+                    <li>4 a 8 años: $2</li>
+                    <li>9 a 16 años: $5</li>
+                    <li>17 a 35 años: $7</li>
+                    <li>Mayor de 35 años: $10</li>
+                </ul>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; Interfaces Interactivas con JavaScript - 18 de noviembre de 2025 - Todos los derechos reservados | Taller 1 desarrollado por Shirley Wen | Universidad Tecnológica de Panamá</p>
+    </footer>
+
+    <script src="js/problema1.js"></script>
+</body>
+</html>
